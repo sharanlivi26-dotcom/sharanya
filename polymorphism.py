@@ -19,3 +19,5 @@ operations = [Addition(), Subtraction()]
 for operation in operations:
     print(operation.calc())
 
+print("hello")
+
